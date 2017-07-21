@@ -5,6 +5,11 @@
     * [Actions](https://github.com/tangotargeting/tango-documentation/wiki/What-is-a-campaign%3F#actions)
     * [Rules](https://github.com/tangotargeting/tango-documentation/wiki/What-is-a-campaign%3F#rules)
 * [[Creating a campaign]]
+    * [[Type]]
+    * [[Details]]
+    * [[Content (The Message)]]
+    * [[Specifics]]
+    * [[Audience]]
 * [[Real-time campaigns]]
 * [[Scheduled campaigns]]
 * [[Recurrent campaigns]]
