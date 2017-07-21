@@ -31,8 +31,9 @@ _The elements marked with asterisk(*) are mandatory._
 ### Actions
 Simply put, an action is what happens when the user taps or clicks a button that comes with a message. For instance, a campaign may be giving away a 30% discount for books bought on Amazon. Naturally, the primary action in this case, should take you to a web page were the user can view the discount code. The image below demonstrates how such an action can be created.
 
+![View discount action](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/Screen%20Shot%202017-07-21%20at%2016.36.09.png)
+
+
 ### Rules
 
 ### Creating a campaign
-
-![View discount action](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/Screen%20Shot%202017-07-21%20at%2016.36.09.png)
