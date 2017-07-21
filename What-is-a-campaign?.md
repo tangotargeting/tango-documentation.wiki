@@ -3,14 +3,14 @@ At Tango Targeting we view a campaign is a process of presenting messages to use
 
 ### The message
 
-Here are a few examples of messages that can be presented to the users.
+Probably the most important part of a campaign is the message it sends to the users. This message is responsible, in most cases, for convincing the user to take action. Here are a few examples of messages that can be presented to the users.
 
 <img src="https://raw.githubusercontent.com/tangotargeting/documentation/gh-pages/images/Hogwarts%20Express%20Sale%20Message.png" style="display:inline-block; margin-left:15px;" width="30%"/>
 <img src="https://raw.githubusercontent.com/tangotargeting/documentation/gh-pages/images/Spider-Man%20Homecoming%20Message.png" style="display:inline-block; margin-left:15px;" width="30%"/>
 <img src="https://raw.githubusercontent.com/tangotargeting/documentation/gh-pages/images/Barnes%20%26%20Noble%20Message.png" style="display:inline-block; margin-left:15px;" width="30%"/>
 
 
-Naturally, there is a minimum required for each message and it can be implemented in a matter of seconds. However, this is what your users will see, so we recommend investing some time in writing a good message. You can also checkout our [[Guide for impactful campaigns]].
+Naturally, there is a minimum required for each message and it can be implemented in a matter of seconds. However as previously stated, this is what your users will see, so we recommend investing some time in writing a good message. You can also checkout our [[Guide for impactful campaigns]].
 
 
 Below are the elements of which a message is composed. 
@@ -43,3 +43,9 @@ As seen in the image, there are several types of actions you can add to a messag
 * **CUSTOM** - custom actions that are handled at development time
 
 Note that sometimes there are more applications that can perform a specific task. For instance you may have several browsers installed on your device. If the user doesn't have one set as default, the device may present a list of browsers to choose from, when initiating an URL action. 
+
+### Rules
+
+Every campaign comes with a set of rules. Some rules represent limitations, such as the number of times a message can be displayed. Other rules describe filters, such as audiences or applications. We will cover the rules in the next section of this guide [[Creating a campaign]], where we will walk through the process of creating a campaign.
+
+◀ [[Home]] | [[Creating a campaign]] ▶
