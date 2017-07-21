@@ -1,6 +1,6 @@
 # User Guide
 ### Engagement
-* [What is a campaign]()
+* [What is a campaign](https://github.com/tangotargeting/tango-documentation/wiki/What-is-a-campaign%3F)
 * [Real-time campaign]()
 * [Scheduled campaign]()
 * [Recurrent campaign]()
