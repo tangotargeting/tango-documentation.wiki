@@ -11,7 +11,7 @@ Here are a few examples of messages that can be presented to the users.
 <img src="https://raw.githubusercontent.com/tangotargeting/documentation/gh-pages/images/Barnes%20%26%20Noble%20Message.png" style="display:inline-block; margin-left:15px;" width="30%"/>
 
 
-Naturally, there is a minimum required for each message and it can be implemented in a matter of seconds. However, this is what your users will see, so recommend investing some time in writing a good message. You can also checkout our [Guide for impactful campaigns](www.google.com).
+Naturally, there is a minimum required for each message and it can be implemented in a matter of seconds. However, this is what your users will see, so recommend investing some time in writing a good message. You can also checkout our [[Guide for impactful campaigns]].
 
 
 Below are the elements of which a message is composed. 
