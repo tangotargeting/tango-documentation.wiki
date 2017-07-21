@@ -1,7 +1,3 @@
-
-# Engagement
-Engaging with the customers is vital to your product's health. Hence, Tango Targeting's main goal is to provide intelligent ways to interact with users. To be able to quantify the engagement we use campaigns.
-
 ## What is a campaign?
 A campaign is a process of presenting messages to users and collecting their "responses". Each campaign is composed of **a message**, **a set of actions**, **a set of rules** for presenting the message **and useful statistics** based on the aggregated user actions data.
 
