@@ -33,14 +33,14 @@ Simply put, an action is what happens when the user taps or clicks a button that
 
 ![View discount action](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/Screen%20Shot%202017-07-21%20at%2016.36.09.png)
 
-As you can see in the image, there are several types of actions you can add to a message. All action types, except *CUSTOM* work out of the box. Here is what each of the does:
+As seen in the image, there are several types of actions you can add to a message. All action types, except **CUSTOM** work out of the box. Here is what each of the does:
 
-* URL - opens a web page in your default browser at the specified link
-* CALL - opens the phone application with the specified number filled
-* TEXT - opens the messaging application with the number filled (if provided)
-* APP - attempts to launch the application with the specified identifier (bundleId or package name)
-* EMAIL - prepares an email in your email application with the specified email filled
-* CUSTOM - custom actions that are handled at development time
+* **URL** - opens a web page in your default browser at the specified link
+* **CALL** - opens the phone application with the specified number filled
+* **TEXT** - opens the messaging application with the number filled (if provided)
+* **APP** - attempts to launch the application with the specified identifier (bundleId or package name)
+* **EMAIL** - prepares an email in your email application with the specified email filled
+* **CUSTOM** - custom actions that are handled at development time
 
 ### Rules
 
