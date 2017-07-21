@@ -42,8 +42,4 @@ As seen in the image, there are several types of actions you can add to a messag
 * **EMAIL** - prepares an email in your email application with the specified email filled
 * **CUSTOM** - custom actions that are handled at development time
 
-Note that sometimes there are more applications that can perform a specific task. For instance you may have several browsers installed on your device. If the user doesn't have one set as default, the device may present a list of browsers to choose from, when initiating an URL action.
-
-### Rules
-
-### Creating a campaign
+Note that sometimes there are more applications that can perform a specific task. For instance you may have several browsers installed on your device. If the user doesn't have one set as default, the device may present a list of browsers to choose from, when initiating an URL action. 
