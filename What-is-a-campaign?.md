@@ -46,6 +46,6 @@ Note that sometimes there are more applications that can perform a specific task
 
 ### Rules
 
-Every campaign comes with a set of rules. Some rules represent limitations, such as the number of times a message can be displayed. Other rules describe filters, such as audiences or applications. We will cover the rules in the next section of this guide [[Creating a campaign]], where we will walk through the process of creating a campaign.
+Every campaign comes with a set of rules. Some rules represent limitations, such as the number of times a message can be displayed. Others describe filters, such as audiences or applications. We will cover the rules in the next section of this guide [[Creating a campaign]], where we will walk through the process of creating a campaign.
 
 ◀ [[Home]] | [[Creating a campaign]] ▶
