@@ -38,8 +38,29 @@ Now that we have our content built, lets move to the next step.
 
 ### Specifics
 
-![Create campaign Step 3 (Specifics)](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20step%20specifics.png)
+![Create campaign Step 4 (Specifics)](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20step%20specifics.png)
 
 Here we have some rules for displaying the message, such as how many devices should receive the message or the maximum displays for each device, etc. Most probably, we will rarely use these rules but it is good to know them if we have some limitations for our campaign. For instance, if we had only 1000 discounts available, we could set the *Device limit* to 1000.
 
 We are happy with the default values as we want our campaign to reach as many customers as possible, so we will simply move on to the next step.
+
+### Audience
+
+![Create campaign step 5 (Audience)](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20step%20audience.png)
+
+We are almost done. Before sending the campaign we have to decide who should receive it. First of all, we may have several applications added to our account. We will choose the ones that are of interest to us. 
+
+After selecting the the apps, we can filter further by adding tags. Tags are some strings defining a certain group of users (e.g.: "student", "shopper", etc.). We will ignore tags for now, but more information about them is in section [[What is a segment?]].
+
+Further below are other filters that may e handy to us. For instance, we may want to send the campaign to LG devices only, for that we can check the name of the device in the *Name* dropdown field. 
+
+Note that only the filters that have actual data on the server will be displayed, for example if no iPhone device have yet used our app then no iPhone data will reach Tango servers and **iPhone** will not appear in the *Name* filter.
+
+Getting back to our scenario, lets suppose we don't want to filter anything, so wi will continue with finishing the creating our campaign. We'll hit **Continue** and see a screen with the overview of our campaign. If we missed something or want to make changes to the campaign we can do that by pressing the **Edit** button. Otherwise we will continue with submitting the campaign.
+
+![Create campaign submit](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20submit.png)
+
+### Send/Activate
+
+
+
