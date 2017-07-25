@@ -28,7 +28,7 @@ We chose to create a scheduled campaign, but now we are given three options. We 
 
 Scrolling down and clicking the **Continue** button will take us to the screen where we will build the content presented to the user when the notification is received.
 
-![Create Campaign Step 3 (Content)](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20step%20content.
+![Create Campaign Step 3 (Content)](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20step%20content.png)
 
 Let's add a title the title "Celebrate Penguin Airlines" and a body that describes the offer. Also, we must add the primary action. In our case it will take the user to the home page of Penguin Airlines website where the user can start booking flights and find additional information about the offer. We could add a secondary action that could open another web page with other ways to benefit of the offer, like becoming a member.
 
