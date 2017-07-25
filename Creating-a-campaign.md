@@ -22,7 +22,7 @@ Apart from specifying the campaign name, this step is the only one that differs 
 
 We chose to create a scheduled campaign, but now we are given three options. We said we want to send the our offer in real time, meaning we want a push notification, so we will choose to **Send immediately**. For more on real-time campaigns check [[Real-time campaigns]] page. The other two options are discussed in [[Scheduled campaigns]] and [[Recurrent campaigns]].
 
-### Content [[The Message]]
+### Content (The Message)
 
 Scrolling down and clicking the **Continue** button will take us the screen where we will build the content presented to the user when the notification is received.
 
