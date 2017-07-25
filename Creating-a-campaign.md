@@ -17,3 +17,7 @@ Following this section are details for each campaign type. For this scenario we 
 The next thing we'll see is a screen were we will add some details about our campaign.
 
 ![Create Campaign Step 2 (Details)](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20step%20details.png)
+
+Apart from specifying the campaign name, this step is the only one that differs for each campaign type. Every campaign must have a name for easy identification. Thus, the name must be unique. We will call ours **5th Anniversary Celebration Discount**. 
+
+We chose to create a scheduled campaign, but now we are given three options. We said we want to send the our offer in real time, meaning we want a push notification, so we will choose to **Send immediately**. For more on real-time campaigns check [[Real-time campaigns]] page. The other two options are discussed in [[Scheduled campaigns]] and [[Recurrent campaigns]].
