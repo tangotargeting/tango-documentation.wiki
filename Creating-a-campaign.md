@@ -24,6 +24,20 @@ We chose to create a scheduled campaign, but now we are given three options. We 
 
 ### Content (The Message)
 
-Scrolling down and clicking the **Continue** button will take us the screen where we will build the content presented to the user when the notification is received.
+Scrolling down and clicking the **Continue** button will take us to the screen where we will build the content presented to the user when the notification is received.
 
-![Create Campaign Step 3 (Content)](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20step%20content.png)
+![Create Campaign Step 3 (Content)](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20step%20content.
+
+Let's add a title the title "Celebrate Penguin Airlines" and a body that describes the offer. Also, we must add the primary action. In our case it will take the user to the home page of Penguin Airlines website where the user can start booking flights and find additional information about the offer. We could add a secondary action that could open another web page with other ways to benefit of the offer, like becoming a member.
+
+It is also a good idea to add an image with the company logo (maybe with some fireworks in this case) for a stronger impact on the user. 
+
+Now that we have our content built, lets move to the next step.
+
+### Specifics
+
+![Create campaign Step 3 (Specifics)](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20step%20specifics.png)
+
+Here we have some rules for displaying the message, such as how many devices should receive the message or the maximum displays for each device, etc. Most probably, we will rarely use these rules but it is good to know them if we have some limitations for our campaign. For instance, if we had only 1000 discounts available, we could set the *Device limit* to 1000.
+
+ We are happy with defaults though, so we'll move to the next step.
