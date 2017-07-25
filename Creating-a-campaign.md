@@ -42,4 +42,4 @@ Now that we have our content built, lets move to the next step.
 
 Here we have some rules for displaying the message, such as how many devices should receive the message or the maximum displays for each device, etc. Most probably, we will rarely use these rules but it is good to know them if we have some limitations for our campaign. For instance, if we had only 1000 discounts available, we could set the *Device limit* to 1000.
 
- We are happy with defaults though, so we'll move to the next step.
+We are happy with the default values as we want our campaign to reach as many customers as possible, so we will simply move on to the next step.
