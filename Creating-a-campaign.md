@@ -1,8 +1,10 @@
 ![Steps for creating a campaign](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/steps%20for%20creating%20a%20campaign.png)
 
-In this section we will walk you through the process of creating a campaign. Suppose Penguin Airlines has 50% discounts for all destinations on its 5th Anniversary Celebration. The goal of the campaign is to send a real time message (push notification) to all users to inform them about this special offer and allow them to quickly book flights.
+In this section we will walk you through the process of creating a campaign. 
 
-To create a campaign the **Campaigns** tab in the left side menu must be selected. Once we are there we will press the blue button in the top right corner labeled "New Campaign".
+Suppose Penguin Airlines has 50% discounts for all destinations on its 5th Anniversary Celebration. The goal of the campaign is to send a real time message (push notification) to all users to inform them about this special offer and allow them to quickly book flights.
+
+To create a campaign the **Campaigns** tab in the left side menu must be selected. Once we are there we will press the blue button in the top right corner labeled *New Campaign*.
 
 ### Type
 
