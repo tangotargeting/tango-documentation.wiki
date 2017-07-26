@@ -5,11 +5,12 @@
     * [Actions](https://github.com/tangotargeting/tango-documentation/wiki/What-is-a-campaign%3F#actions)
     * [Rules](https://github.com/tangotargeting/tango-documentation/wiki/What-is-a-campaign%3F#rules)
 * [[Creating a campaign]]
-    * [[Type]]
-    * [[Details]]
-    * [[Content (The Message)]]
-    * [[Specifics]]
-    * [[Audience]]
+    * [Type](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#type)
+    * [Details](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#details)
+    * [Content (The Message)]((https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#content-the-message)
+    * [Specifics](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#specifics)
+    * [Audience](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#audience)
+    * [Send/Activate](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#sendactivate)
 * [[Real-time campaigns]]
 * [[Scheduled campaigns]]
 * [[Recurrent campaigns]]
