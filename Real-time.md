@@ -4,4 +4,4 @@ The concept behind real-time campaigns is quite simple as they are basically pus
 
 A real-time campaign is the simplest to create. We have an full example in [[Creating a campaign]] sections.
 
-◀ [[Creating a campaign]] | [[Scheduled campaigns]] ▶
+◀ [[Scheduled campaigns]] | [[Specific dates]] ▶
