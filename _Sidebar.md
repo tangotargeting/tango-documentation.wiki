@@ -7,7 +7,7 @@
 * [[Creating a campaign]]
     * [Type](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#type)
     * [Details](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#details)
-    * [Content (The Message)]((https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#content-the-message)
+    * [Content (The Message)](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#content-the-message)
     * [Specifics](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#specifics)
     * [Audience](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#audience)
     * [Send/Activate](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#sendactivate)
