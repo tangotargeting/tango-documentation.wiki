@@ -16,7 +16,9 @@
     * [[Real-time campaigns]]
     * [[Specific dates campaigns]]
     * [[Recurrent campaigns]]
+* [[Location campaigns]]
 * [[Search based campaigns]]
+* [[Automated campaigns]]
 * [[Guide for writing impactful campaigns]]
 ### Segmentation
 * [[What is a segment?]]
