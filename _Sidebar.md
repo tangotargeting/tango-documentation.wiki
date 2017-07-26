@@ -12,9 +12,10 @@
     * [Specifics](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#specifics)
     * [Audience](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#audience)
     * [Send/Activate](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#sendactivate)
-* [[Real-time campaigns]]
 * [[Scheduled campaigns]]
-* [[Recurrent campaigns]]
+    * [[Real-time campaigns]]
+    * [[Specific dates campaigns]]
+    * [[Recurrent campaigns]]
 * [[Search based campaigns]]
 * [[Guide for writing impactful campaigns]]
 ### Segmentation
