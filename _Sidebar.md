@@ -13,9 +13,9 @@
     * [Audience](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#audience)
     * [Send/Activate](https://github.com/tangotargeting/tango-documentation/wiki/Creating-a-campaign#sendactivate)
 * [[Scheduled campaigns]]
-    * [[Real-time campaigns]]
-    * [[Specific dates campaigns]]
-    * [[Recurrent campaigns]]
+    * [[Real-time]]
+    * [[Specific dates]]
+    * [[Recurrent]]
 * [[Location campaigns]]
 * [[Search based campaigns]]
 * [[Automated campaigns]]
