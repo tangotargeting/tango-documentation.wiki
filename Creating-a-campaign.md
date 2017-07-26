@@ -6,6 +6,11 @@ Suppose Penguin Airlines has 50% discounts for all destinations on its 5th Anniv
 
 To create a campaign the **Campaigns** tab in the left side menu must be selected. Once we are there we will press the blue button in the top right corner labeled *New Campaign*.
 
+### Enter your account
+
+If you don't have an account yet, create one by starting a demo at [this URL](https://app.tangotargeting.com/demo-request). Then, to be able to test the campaigns, please install the [Android]() or [iOS]() app on your phone and scan the QR code from your Tango account.
+
+
 ### Type
 
 The first step in creating a campaign is to determine its type. In the image below is represented what we see in the Tango Console. 
