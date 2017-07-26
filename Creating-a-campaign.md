@@ -81,5 +81,5 @@ More information about campaign insights is covered in the [[Insights]] section.
 
 We are done.
 
-◀ [[What is a campaign?]] | [[Real-time campaigns]] ▶
+◀ [[What is a campaign?]] | [[Scheduled campaigns]] ▶
 
