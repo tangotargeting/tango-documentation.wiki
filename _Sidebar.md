@@ -1,4 +1,4 @@
-# User Guide
+## User Guide
 ### Engagement
 * [[What is a campaign?]]
     * [The Message](https://github.com/tangotargeting/tango-documentation/wiki/What-is-a-campaign%3F#the-message)
@@ -26,7 +26,7 @@
 ### Insights
 * [[Overview]]
 * [[Campaign reports]]
-# Developer Guide
+## Developer Guide
 ### Android
 * [[Integration]]
 ### iOS
