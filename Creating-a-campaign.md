@@ -62,5 +62,19 @@ Getting back to our scenario, lets suppose we don't want to filter anything, so 
 
 ### Send/Activate
 
+Once we have finished and submitted our campaign we will see it at the top of the campaigns list under *Drafts*.
 
+![Create campaign send](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20send.png)
+
+For real-time campaigns we have the "SEND NOW" option. All the other campaigns have "ACTIVATE". The difference is that real-time campaigns are pushed immediately to all devices, whilst the others reach the devices when the devices are ready to synchronize with the server data. The latter ensures that all matching devices will receive the campaign.
+
+Pressing "SEND NOW" will open a confirmation dialog which also informs us about the number of targeted devices and the option to "PROCEED" or "POSTPONE". When we are sure we want to send it we will hit "PROCEED". The next thing we would most likely want to do is to see the impact our campaign had: how many devices where reached, how many users saw the message and how many started booking a flight, etc. This information is available when clicking the the campaign in the *In Progress* campaign list.
+
+![Create campaign statistics](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/create%20campaign%20step%20statistics.png)
+
+More information about campaign insights is covered in the [[Insights]] section.
+
+We are done.
+
+◀ [[What is a campaign]] | [[Real-time campaigns]] ▶
 
