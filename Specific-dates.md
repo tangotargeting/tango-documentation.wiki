@@ -1,6 +1,6 @@
 Specific dates campaigns are useful when there are several dates relevant for the campaign. For example, a bookstore has special giveaways on Christmas day and on the first day of the new year. One way to inform the customers is to create two real-time campaigns on each of the two days. Suppose the content of the message is the same for both campaigns. A simpler way to achieve this is by creating a single campaign and adding those two dates. 
 
-To start creating a scheduled campaign go to your Tango account and select the Campaigns tab in the left side menu. Press on **New Campaign** and select a platform you want to create the campaign for. Then simply choose **Scheduled Campaign**. On the next page input the title of the campaign and choose **Send on specific dates**. A container will expand where you can add the dates.
+To start creating a scheduled campaign go to your Tango account and select the *Campaigns* tab in the left side menu. Press on **New Campaign** and select a platform you want to create the campaign for. Then simply choose **Scheduled Campaign**. On the next page input the title of the campaign and choose **Send on specific dates**. A container will expand where you can add the dates.
 
 ![Specific dates campaign](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/specific%20dates%20campaign%20details.png) 
 
