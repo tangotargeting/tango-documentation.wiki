@@ -1,0 +1,7 @@
+We discussed in the previous sections about when the Specific Dates campaigns are useful. Considering the same idea, let's say we want a campaign for a restaurant with a daily menu of the day for every week day. Suppose the campaign should run for a whole month. Real-time campaigns are obviously not so easy to implement as it would mean about 20 separate campaigns and we lose the benefit of having aggregated insights. The latter can be fixed with a Specific Dates campaign, but we still have to add 20 individual dates.
+
+We can se the pattern for this scenario. Every day of the week from Monday to Friday repeated every week from a starting date until an ending date. This can be easily solved with a Recurrent campaign.
+
+To start creating a recurrent campaign go to your Tango account and select the *Campaigns* tab in the left side menu. Press on **New Campaign** and select a platform you want to create the campaign for. Then simply choose **Scheduled Campaign**. On the next page input the title of the campaign and choose **Send repeatedly**. A container will expand where you can define the recurrence pattern.
+
+![Recurrent campaign details](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/recurrent%20campaign%20details.png)
