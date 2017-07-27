@@ -5,3 +5,19 @@ We can se the pattern for this scenario. Every day of the week from Monday to Fr
 To start creating a recurrent campaign go to your Tango account and select the *Campaigns* tab in the left side menu. Press on **New Campaign** and select a platform you want to create the campaign for. Then simply choose **Scheduled Campaign**. On the next page input the title of the campaign and choose **Send repeatedly**. A container will expand where you can define the recurrence pattern.
 
 ![Recurrent campaign details](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/recurrent%20campaign%20details.png)
+
+Start by setting the campaign's start and end by choosing dates for the *Starting* field at the top of the form and *Ending* at the bottom. There are three types of repetition that behave in the following manner:
+
+* Repeat daily
+    * Each day is considered active, meaning;
+    * Every day between *Starting* date and *Ending* date the user will be presented the campaign's message at the best time in the defined hour interval.
+* Repeat weekly
+    * The days with a blue background are chosen as active;
+    * On each of the active days a the user will be presented the campaign's message;
+    * At least one day of the week must be selected.
+* Repeat monthly
+    * The days with a blue background are chosen as active;
+    * On each of the active days a the user will be presented the campaign's message;
+    * If no day is selected, the current month day will be selected by default;
+    * The repeating interval is one month;
+    * If 31 is selected and the next month has 30 days, then the next month 30th will be the active day. This will preserve to the following month, meaning it will not come back to 31st again. 
