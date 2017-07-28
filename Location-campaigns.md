@@ -7,3 +7,7 @@ To create a location campaign go to your Tango account and select the Campaigns 
 In step 2, specify the start and end date.
 
 ![Location campaign details limits](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/location%20campaign%20details%20limits.png)
+
+Further below is a map on which the points of interest(locations) should be specified. A location is a blue filled circle with an additional surrounding circle defining the range of the active zone. 
+
+![Location campaign limits locations](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/location%20campaign%20details%20locations.png)
