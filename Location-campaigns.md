@@ -8,6 +8,12 @@ In step 2, specify the start and end date.
 
 ![Location campaign details limits](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/location%20campaign%20details%20limits.png)
 
-Further below is a map on which the points of interest(locations) should be specified. A location is a blue filled circle with an additional surrounding circle defining the range of the active zone. 
+Further below is a Google map on which the points of interest(locations) should be specified. A location is a blue filled circle with an additional surrounding circle defining the range of the active zone. Additionally, you can use the search bar if you can't find a place on the map.
 
 ![Location campaign limits locations](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/location%20campaign%20details%20locations.png)
+
+Below the map is the list of all selected locations. On the right side for each item you can choose one of the three events that will trigger the campaign: **ENTER**, **LEAVE**, **STAY**. When choosing *STAY* you will also have to specify the amount of time needed to pass after the ENTER event was triggered. We recommend choosing at least 1 minute, otherwise it doesn't differ too much from an ENTER trigger.
+
+![Location campaign details locations list](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/location%20campaing%20details%20locations%20list.png)
+
+On the far left, each item has a spinner which specifies the range of the location.
