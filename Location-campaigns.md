@@ -16,4 +16,4 @@ Below the map is the list of all selected locations. On the right side for each 
 
 ![Location campaign details locations list](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/location%20campaing%20details%20locations%20list.png)
 
-On the far left, each item has a spinner which specifies the range of the location.
+On the far left, each item has a spinner which specifies the range of the location. The location precision may vary from a device to another. Hence, it is a good idea to have some extra meters to better coverage.
