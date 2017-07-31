@@ -8,6 +8,6 @@ Next, set the period period the campaign should be active. In the following imag
 
 The last field is where the trigger should be defined. It should be an descriptive and intuitive short sentence. Once you're done with this step, press **Continue** and follow the next steps covered in [[Creating a campaign]].
 
-After you finished creating the campaign some work must done development-wise, which is adding the code deciding when to trigger the campaign and actually triggering it through Tango Targeting SDK. For full instructions on how to do that, please follow the guides [Android]() [iOS]().
+After you finished creating the campaign some work must done development-wise, which is adding the code deciding when to trigger the campaign and actually triggering it through Tango Targeting SDK. For full instructions on how to do that, please follow the guides [Android]() and [iOS]().
 
 ◀ [[Locations campaigns]] | [[Search campaigns]] ▶
