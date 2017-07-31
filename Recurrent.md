@@ -22,6 +22,6 @@ Start by setting the campaign's start and end by choosing dates for the *Startin
     * The repeating interval is one month;
     * If 31 is selected and the next month has 30 days, then the next month 30th will be the active day. This will preserve to the following month, meaning it will not come back to 31st again. 
 
-Once repeating pattern is defines follow the next steps covered in [[Creating a campaign]].
+Once the repeating pattern is defined follow the next steps covered in [[Creating a campaign]].
 
 ◀ [[Specific dates]] | [[Location campaigns]] ▶
