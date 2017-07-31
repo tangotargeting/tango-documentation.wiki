@@ -29,6 +29,12 @@
 ## Developer Guide
 ### Android
 * [[Integration]]
+    * [[Test]]
+* [[Handle custom actions]]
+* [[Trigger automated campaigns]]
 ### iOS
 * [[Integration]]
+    * [[Test]]
+* [[Handle custom actions]]
+* [[Trigger automated campaigns]]
 ### API reference
