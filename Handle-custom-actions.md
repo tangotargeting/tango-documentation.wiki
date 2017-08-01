@@ -1,4 +1,4 @@
-Create a BroadcastReceiver that will intercept the actions:
+To handle custom actions on Android you have to create a BroadcastReceiver that will intercept the actions:
 
 ```Java
 public class CustomActionReceiver extends BroadcastReceiver {
@@ -7,12 +7,12 @@ public class CustomActionReceiver extends BroadcastReceiver {
   @Override public void onReceive(Context context, Intent intent) {
     String action = intent.getStringExtra(KEY_CTA);
     if (action != null) {
-      //DO What you nee
+      // Check what action was received and handle it
     }
   }
 }
 ```
-and declare it in the `AndroidManifest.xml` file:
+then declare it in the `AndroidManifest.xml` file:
 ```xml
 <application>
     ...
@@ -24,3 +24,5 @@ and declare it in the `AndroidManifest.xml` file:
     ...
 </application>
 ```
+
+◀ [[Installation]] | [[Trigger Automated]] ▶
