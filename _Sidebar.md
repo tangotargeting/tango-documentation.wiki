@@ -27,14 +27,14 @@
 * [[Overview]]
 * [[Campaign reports]]
 ## Developer Guide
-### Android
-* [[Installation]]
-* [[Handle custom actions]]
-* [[Trigger automated campaigns]]
-* [[Manage segments]]
-### iOS
-* [[Installation]]
-* [[Handle custom actions]]
-* [[Trigger automated campaigns]]
-* [[Manage segments]]
+* Android
+    * [[Installation]]
+    * [[Handle custom actions]]
+    * [[Trigger automated campaigns]]
+    * [[Manage segments]]
+* iOS
+    * [[Installation]]
+    * [[Handle custom actions]]
+    * [[Trigger automated campaigns]]
+    * [[Manage segments]]
 ### API reference
