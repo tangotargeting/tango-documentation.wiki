@@ -28,13 +28,11 @@
 * [[Campaign reports]]
 ## Developer Guide
 ### Android
-* [[Integration]]
-    * [[Test]]
+* [[Installation]]
 * [[Handle custom actions]]
 * [[Trigger automated campaigns]]
 ### iOS
-* [[Integration]]
-    * [[Test]]
+* [[Installation]]
 * [[Handle custom actions]]
 * [[Trigger automated campaigns]]
 ### API reference
