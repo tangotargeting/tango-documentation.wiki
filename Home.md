@@ -17,8 +17,8 @@
     * [[Specific dates]]
     * [[Recurrent]]
 * [[Location campaigns]]
-* [[Search based campaigns]]
 * [[Automated campaigns]]
+* [[Search campaigns]]
 * [[Guide for writing impactful campaigns]]
 ### Segmentation
 * [[What is a segment?]]
@@ -28,7 +28,11 @@
 * [[Campaign reports]]
 ## Developer Guide
 ### Android
-* [[Integration]]
+* [[Installation]]
+* [[Handle custom actions]]
+* [[Trigger automated campaigns]]
 ### iOS
-* [[Integration]]
+* [[Installation]]
+* [[Handle custom actions]]
+* [[Trigger automated campaigns]]
 ### API reference
