@@ -80,3 +80,5 @@ There are open-source libraries that can help you manage runtime permissions. So
 ## You are ready to go!
 
 At this point you should be able to use Tango with most of its functionality. The following step is for enabling handling custom triggered campaigns' actions.
+
+[[Handle custom actions]] ▶
