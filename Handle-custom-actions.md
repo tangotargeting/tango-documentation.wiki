@@ -25,4 +25,4 @@ then declare it in the `AndroidManifest.xml` file:
 </application>
 ```
 
-◀ [[Installation]] | [[Trigger Automated]] ▶
+◀ [[Installation]] | [[Trigger automated campaigns]] ▶
