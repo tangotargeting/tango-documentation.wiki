@@ -31,8 +31,10 @@
 * [[Installation]]
 * [[Handle custom actions]]
 * [[Trigger automated campaigns]]
+* [[Manage segments]]
 ### iOS
 * [[Installation]]
 * [[Handle custom actions]]
 * [[Trigger automated campaigns]]
+* [[Manage segments]]
 ### API reference
