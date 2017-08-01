@@ -10,4 +10,4 @@ The last field is where the trigger should be defined. It should be an descripti
 
 After you finished creating the campaign some work must done development-wise, which is adding the code deciding when to trigger the campaign and actually triggering it through Tango Targeting SDK. For full instructions on how to do that, please follow the guides [Android]() and [iOS]().
 
-◀ [[Locations campaigns]] | [[Search campaigns]] ▶
+◀ [[Location campaigns]] | [[Search campaigns]] ▶
