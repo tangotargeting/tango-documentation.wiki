@@ -1,4 +1,4 @@
-To handle custom actions on Android you have to create a BroadcastReceiver that will intercept the actions:
+To handle custom [actions](https://github.com/tangotargeting/tango-documentation/wiki/What-is-a-campaign%3F#actions) on Android you have to create a BroadcastReceiver that will intercept the actions:
 
 ```Java
 public class CustomActionReceiver extends BroadcastReceiver {
