@@ -5,3 +5,5 @@ There are cases when you want to interact with a customer based on what a search
 To start creating a recurrent campaign go to your Tango account and select the *Campaigns* tab in the left side menu. Press on **New Campaign** and select as your platform. Then, simply choose **Search Campaign**. 
 
 ![Search campaign details](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/search%20campaign%20details.png)
+
+After filling the campaign name, set the period the campaign should be active. Further on, specify the keywords that will trigger the campaign. 
