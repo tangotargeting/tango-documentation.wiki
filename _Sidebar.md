@@ -32,9 +32,11 @@
     * [[Handle custom actions]]
     * [[Trigger automated campaigns]]
     * [[Manage segments]]
+    * [[Cordova support]]
 * iOS
     * [[Installation]]
     * [[Handle custom actions]]
     * [[Trigger automated campaigns]]
     * [[Manage segments]]
+    * [[Cordova support]]
 ### API reference
