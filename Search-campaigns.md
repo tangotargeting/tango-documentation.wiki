@@ -6,4 +6,14 @@ To start creating a recurrent campaign go to your Tango account and select the *
 
 ![Search campaign details](https://raw.githubusercontent.com/tangotargeting/tango-documentation/master/search%20campaign%20details.png)
 
-After filling the campaign name, set the period the campaign should be active. Further on, specify the keywords that will trigger the campaign. 
+After filling the campaign name, set the period the campaign should be active. Further on, specify the keywords that will trigger the campaign. The rules for keywords are as follows:
+
+* **+positive keywords** - must be inputed with a leading "+" sign and represent keywords that must appear in the search phrase. Example: for the *+men's* keyword the search phrase "men's shoes" will match, whereas "women's shoes" will fail;
+* **-negative keywords** - must be inputed with a leading "-" sign and represent keywords that must not be present in the search. Example: for the *-men's* keyword the search phrase "men's and women's shoes" will fail, whereas "men's shoes" will match;
+* **"exact keywords"** - must be wrapped with double quotes and represent expressions that must be present in the search phrase exactly as specified. Example: for the *"men's shoes"* the search phrase "men's blue shoes" will fail, whereas "men's shoes in Orlando" will match.
+
+You can save the keywords for later usage and if you already had defined Google AdWords in other projects and want to reuse them you can do so by clicking **IMPORT ADWORDS**.
+
+Once you've defined all the keywords, follow the next steps covered in [[Creating a campaign]].
+
+◀ [[Automated campaigns]] | [[Guide for writing impactful campaigns]] ▶
