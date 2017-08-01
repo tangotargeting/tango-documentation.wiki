@@ -82,3 +82,10 @@ There are open-source libraries that can help you manage runtime permissions. So
 At this point you should be able to use Tango with most of its functionality. The following step is for enabling handling custom triggered campaigns' actions.
 
 [[Handle custom actions]] ▶
+
+ [1]: http://tangotargeting.com
+ [2]: https://app.tangotargeting.com/integration/android
+ [3]: https://firebase.google.com/docs/android/setup
+ [4]: https://developer.android.com/training/permissions/requesting.html#perm-check
+ [5]: https://github.com/Karumi/Dexter
+ [6]: https://github.com/hotchemi/PermissionsDispatcher
