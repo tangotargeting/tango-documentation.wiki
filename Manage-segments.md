@@ -7,3 +7,5 @@ To manage the segments on Android devices we have provided three useful static m
 * `Tango.getTags()` - returns a set of tags associated with the device.
 
 It is important to note the fact that tags can be associated with the device externally. However, `Tango.getTags()` will only return the tags managed locally with `Tango.addTags()` and `Tango.deleteTags()`.
+
+◀ [[Trigger automated campaigns]] | [[Cordova support]] ▶
