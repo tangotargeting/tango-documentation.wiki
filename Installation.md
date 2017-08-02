@@ -81,6 +81,10 @@ There are open-source libraries that can help you manage runtime permissions. So
 
 At this point you should be able to use Tango with most of its functionality. The following step is for enabling handling custom triggered campaigns' actions.
 
+## Test
+
+To test if the installation succeeded you should enter the Tango Targeting account then create and activate some campaigns. The easiest way is to create a real-time campaign but it pays off to test all campaigns as some of them have specific needs(like location permissions). Also, if a campaign doesn't trigger it is possible it did not reach the device yet as the synchronization happens approximately every ten minutes. To go around this, you could simply restart the application and a synchronization will immediately trigger. Note that real-time campaigns don't need any synchronization to work. 
+
 [[Handle custom actions]] ▶
 
  [1]: http://tangotargeting.com
