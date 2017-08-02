@@ -44,12 +44,12 @@ After filling the Podfile save it and run the following command in the Terminal:
 $ pod install
 ```
 
-Close your project, go to your project location on disk and open the workspace the newly created `.xcworkspace` file inside your project directory. Now the framework can be used, and for that please follow "How to use" guide.
+Close your project, go to your project location on disk and open the workspace the newly created `.xcworkspace` file inside your project directory. Now the framework can be used and for that please follow "How to use" guide.
 
 
 ### iOS 10 Rich Notifications
 
-The library has support for iOS 10 notifications attachments, you can add images, animated gifs in a notification. For using this functionality you will need to create a  [notification service extension](https://developer.apple.com/reference/usernotifications/unnotificationserviceextension/). 
+The library has support for iOS 10 notifications attachments. You can add images and GIF files in a notification. For using this functionality you will need to create a  [notification service extension](https://developer.apple.com/reference/usernotifications/unnotificationserviceextension/). 
 
 Create a new iOS target in Xcode (File -> New -> Target) and select the Notification Service Extension type
 ![NotificationServiceExtension image](https://github.com/tangotargeting/tango-ios/blob/master/Resources/NotificationServiceExtension.png?raw=true)
@@ -63,37 +63,35 @@ use_frameworks!
 pod 'TangoRichNotification', '~> 1.0.1'
 end
 ```
-After filling Podfile save it and run the following command in the Terminal:
+After filling Podfile save it and run the following command in a Terminal window:
 
 ```
 $ pod install
 ```
 
-iOS 10 Notification Framework installed.
-
 ### Add capabilities
 
-For using push notifications you should add the following capabilities. Go to Xcode select the target’s Capabilities pane and enable push notifications: 
+For using push notifications you should enable some more capabilities. Go to Xcode select the target’s Capabilities pane and enable push notifications: 
 
 ![PushNotificatioCapabilities image](https://github.com/tangotargeting/tango-ios/blob/master/Resources/PushNotifications.png?raw=true)
 
-You should also enable Backround Modes an Remote notifications capabilities: 
+You should also enable Background Modes an Remote notifications capabilities: 
 
 ![BackgroundModes image](https://github.com/tangotargeting/tango-ios/blob/master/Resources/BackgroundModes.png?raw=true)
 
 ### APNS Setup
-After you setup the framework in order to use push notification you should create an APNS Certificate which require membership in the [iOS Developer Program](https://developer.apple.com/programs/).
+After you setup the framework in order to use push notification you should create an APNS Certificate which requires membership in the [iOS Developer Program](https://developer.apple.com/programs/).
 
-Go to [Apple Developer Members Center](https://developer.apple.com/account/ios/certificate/) click on App IDs from Identifiers section.
+Go to [Apple Developer Members Center](https://developer.apple.com/account/ios/certificate/), click on App IDs from Identifiers section, then follow the steps provided below.
 
 ![AppIds image](https://github.com/tangotargeting/tango-ios/blob/master/Resources/App%20IDs.png?raw=true)
 
 1. Select your app id. If you don't have an app id created select +  button and fill out the form, be sure you check Push Notification checkbox.
 2. Expand your app by selecting your app id and you will see a field named Push Notifications with yellow or green status icons for development or distribution: ![PushNotificationStatus image](https://github.com/tangotargeting/tango-ios/blob/master/Resources/Push%20Notifications%20Status.png?raw=true)
-3. Click edit button, go to Push Notifications section and press the button create certificate for distribution or development.![CreateCertificate image](https://github.com/tangotargeting/tango-ios/blob/master/Resources/Create%20Certificate.png?raw=true) Follow up the instructions to create an Certificate Signing Request (CSR) file from your Mac. And press continue.
+3. Click edit button, go to Push Notifications section and press the button **Create Certificate...** for distribution or development.![CreateCertificate image](https://github.com/tangotargeting/tango-ios/blob/master/Resources/Create%20Certificate.png?raw=true) Follow the instructions to create a Certificate Signing Request (CSR) file from your Mac. When you're done, press **Continue**.
 4. Upload the CSR and after that press download to get the Certificate.
 5. Open the certificate. Opening the certificate will open Keychain Access.
-6. Select your certificate from  Keychain Access in My Certificates section. If the certificate is not here try in Certificate section. Right clik on it and then Export "Apple iOS Development/Distribution Push Service: your_app_bundle". 
+6. Select your certificate from  Keychain Access in My Certificates section. If the certificate is not here try in Certificate section. Right click on it and then Export "Apple iOS Development/Distribution Push Service: your_app_bundle". 
 This command will export the certificate in a .p12 file with a password.
 
 ### Add Certificate to Tango
