@@ -1,5 +1,3 @@
-## Installation
-
 ### Requirements
 
 - iOS 9.0+ for Tango framework only
