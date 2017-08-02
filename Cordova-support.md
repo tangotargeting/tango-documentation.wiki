@@ -1,3 +1,3 @@
-Tango Targeting SDK can be easily integrated with Cordova with the help of the `cordova-plugin-tango` which is available both on GitHub and as a package on **npmjs**. For full integration and testing documentation, please visit `cordova-plugin-tango`'s [GitHub Repository](https://github.com/tangotargeting/cordova-plugin-tango).
+Tango Targeting SDK can be easily integrated with Cordova with the help of `cordova-plugin-tango,` which is available both on GitHub and on **npmjs**. For full integration and testing documentation, please visit `cordova-plugin-tango`'s [GitHub Repository](https://github.com/tangotargeting/cordova-plugin-tango).
 
 We have also created a [Tango Cordova Demo](https://github.com/tangotargeting/tango-cordova-demo) which is uses `cordova-plugin-tango`.
