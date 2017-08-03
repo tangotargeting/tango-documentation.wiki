@@ -1,4 +1,4 @@
-After adding the framework into the project by following the installation guide, modify your source code to finalize the integration:
+After adding the framework into the project by following the [Installation](https://github.com/tangotargeting/tango-documentation/wiki/Installation---iOS) guide, modify your source code to finalize the integration:
 
 ### Tango framework
 
@@ -72,12 +72,13 @@ Tango.userNotificationCenter(center, willPresent: notification, withCompletionHa
 
 ### TangoRichNotification framework
 
-*1. After creating the Notification service extension, go to NotificationService class:*
+Open the  NotificationService class you have created following the [[Installation Guide]](https://github.com/tangotargeting/tango-documentation/wiki/Installation---iOS) and add the following import:
+
 ``` objc
 import TangoRichNotification
 ```
 
-*2. In `didReceive(_ request: UNNotificationRequest, withContentHandler contentHandler: @escaping (UNNotificationContent)` method remove:*
+Then, in `didReceive(_ request: UNNotificationRequest, withContentHandler contentHandler: @escaping (UNNotificationContent)` method replace the following code:
 ``` objc
 if let bestAttemptContent = bestAttemptContent {
 	// Modify the notification content here...
@@ -85,11 +86,17 @@ if let bestAttemptContent = bestAttemptContent {
 	contentHandler(bestAttemptContent)
 }
 ```
-and add 
+
+with:
+
 ``` objc
 if let bestAttemptContent = bestAttemptContent {
             TangoRichNotification.setupRichContent(content: bestAttemptContent,  apiKey: "apiKey", completionHandler: { (content) in contentHandler(content)})
 }
 ```
 
-**3. Build and run**
+### Test
+
+To test if the installation succeeded you should enter the Tango Targeting account then create and activate some campaigns. The easiest way is to create a real-time campaign but it pays off to test all campaigns as some of them have specific needs(like location permissions).
+
+If a campaign doesn't trigger it is possible it did not reach the device yet as the synchronization is triggered approximately every ten minutes. To go around this, you could simply restart the application and a synchronization will immediately trigger. Note that real-time campaigns don't need any synchronization to work.
