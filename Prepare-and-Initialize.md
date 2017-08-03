@@ -1,8 +1,8 @@
 After adding the framework into the project by following the installation guide, modify your source code to finalize the integration:
 
-**1.Tango framework**
+### Tango framework
 
-*1. Open your project AppDelegate.m file and import the Tango framework*
+Open your project AppDelegate.m file and import the Tango framework.
 
 ``` objc
 import Tango
@@ -14,7 +14,7 @@ Add UNUserNotificationCenterDelegate in app delegate:
 class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterDelegate {}
 ```
 
-*2. In the `didFinishLaunchingWithOptions`, setup notification delegate and initialize SDK with API key by using `initialize` method.*
+In the `didFinishLaunchingWithOptions`, setup notification delegate and initialize SDK with API key by using `initialize` method.
 
 ``` objc
 UNUserNotificationCenter.current().delegate = self
@@ -23,7 +23,7 @@ UNUserNotificationCenter.current().delegate = self
 Tango.initialize(tango: "apiKey")
 ```
 
-*3. After that you should implement the following delegate methods.*
+After that you should implement the following delegate methods.
 ``` objc
 func application(_ application: UIApplication, didReceiveRemoteNotification userInfo: [AnyHashable : Any], fetchCompletionHandler completionHandler: @escaping (UIBackgroundFetchResult) -> Void) {
 Tango.application(application, didReceiveRemoteNotification: userInfo)
@@ -50,7 +50,7 @@ Tango.application(application, didReceive: notification)
 }
 ```
 
-And for iOS 10 you should also add: 
+For iOS 10 you should also add: 
 ``` objc
 // MARK: UNUserNotificationCenterDelegate Methods
 
@@ -68,20 +68,9 @@ Tango.userNotificationCenter(center, willPresent: notification, withCompletionHa
 }
 ```
 
-*4. After initilizing the SDK if you want to add a user to a specific segment you should call  `registerSegments(segments: [String])` method, you can add this whenever you want:*
+***Important:*** If you are going to use a location campaign you need to add in your plist this key NSLocationAlwaysUsageDescription.
 
-``` objc
-func yourCustomMethod() {
-	Tango.registerSegments(segments: ["firstSegment", "secondSegment"])
-}
-```
-
-__*5. If you are going to use a location campaign you need to add in your plist this key NSLocationAlwaysUsageDescription.*__
-
-
-
-
-**2. TangoRichNotification framework**
+### TangoRichNotification framework
 
 *1. After creating the Notification service extension, go to NotificationService class:*
 ``` objc
