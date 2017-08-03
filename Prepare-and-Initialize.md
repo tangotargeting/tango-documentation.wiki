@@ -68,7 +68,7 @@ Tango.userNotificationCenter(center, willPresent: notification, withCompletionHa
 }
 ```
 
-***Important:*** If you are going to use a location campaign you need to add in your plist this key NSLocationAlwaysUsageDescription.
+***Important:*** If you are going to use a location campaign you need to add in your `plist` the following key: `NSLocationAlwaysUsageDescription`.
 
 ### TangoRichNotification framework
 
