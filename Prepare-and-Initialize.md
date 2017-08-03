@@ -50,7 +50,7 @@ func application(_ application: UIApplication, didReceive notification: UILocalN
 }
 ```
 
-For iOS 10 you should also add: 
+For **iOS 10** you should also add: 
 ```swift
 // MARK: UNUserNotificationCenterDelegate Methods
 
