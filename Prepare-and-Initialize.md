@@ -26,27 +26,27 @@ Tango.initialize(tango: "apiKey")
 After that you should implement the following delegate methods.
 ``` objc
 func application(_ application: UIApplication, didReceiveRemoteNotification userInfo: [AnyHashable : Any], fetchCompletionHandler completionHandler: @escaping (UIBackgroundFetchResult) -> Void) {
-Tango.application(application, didReceiveRemoteNotification: userInfo)
+    Tango.application(application, didReceiveRemoteNotification: userInfo)
 }
 
 func application(_ application: UIApplication, didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
-Tango.application(application, didRegisterForRemoteNotificationsWithDeviceToken: deviceToken)
+    Tango.application(application, didRegisterForRemoteNotificationsWithDeviceToken: deviceToken)
 }
 
 func application(_ application: UIApplication, didFailToRegisterForRemoteNotificationsWithError error: Error) {
-Tango.application(application, didFailToRegisterForRemoteNotificationsWithError: error)
+    Tango.application(application, didFailToRegisterForRemoteNotificationsWithError: error)
 }
 
 func application(_ application: UIApplication, didReceiveRemoteNotification userInfo: [AnyHashable : Any]) {
-Tango.application(application, didReceiveRemoteNotification: userInfo)
+    Tango.application(application, didReceiveRemoteNotification: userInfo)
 }
 
 func application(_ application: UIApplication, didRegister notificationSettings: UIUserNotificationSettings) {
-Tango.application(application, didRegister: notificationSettings)
+    Tango.application(application, didRegister: notificationSettings)
 }
 
 func application(_ application: UIApplication, didReceive notification: UILocalNotification) {
-Tango.application(application, didReceive: notification)
+    Tango.application(application, didReceive: notification)
 }
 ```
 
@@ -59,12 +59,12 @@ func userNotificationCenter(_ center: UNUserNotificationCenter,
 didReceive response: UNNotificationResponse,
 withCompletionHandler
 completionHandler: @escaping () -> Void) {
-Tango.userNotificationCenter(center, didReceive: response, withCompletionHandler: completionHandler)
+    Tango.userNotificationCenter(center, didReceive: response, withCompletionHandler: completionHandler)
 }
 
 @available(iOS 10.0, *)
 func userNotificationCenter(_ center: UNUserNotificationCenter, willPresent notification: UNNotification, withCompletionHandler completionHandler: @escaping (UNNotificationPresentationOptions) -> Void) {
-Tango.userNotificationCenter(center, willPresent: notification, withCompletionHandler: completionHandler)
+    Tango.userNotificationCenter(center, willPresent: notification, withCompletionHandler: completionHandler)
 }
 ```
 
@@ -81,9 +81,9 @@ import TangoRichNotification
 Then, in the `didReceive(_ request: UNNotificationRequest, withContentHandler contentHandler: @escaping (UNNotificationContent)` method replace the following code:
 ``` objc
 if let bestAttemptContent = bestAttemptContent {
-	// Modify the notification content here...
-	bestAttemptContent.title = "\(bestAttemptContent.title) [modified]"
-	contentHandler(bestAttemptContent)
+    // Modify the notification content here...
+    bestAttemptContent.title = "\(bestAttemptContent.title) [modified]"
+    contentHandler(bestAttemptContent)
 }
 ```
 
