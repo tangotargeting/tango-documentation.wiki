@@ -114,8 +114,6 @@ This is an universal framework, so due to [App Store submission bug](http://www.
 bash "${BUILT_PRODUCTS_DIR}/${FRAMEWORKS_FOLDER_PATH}/Tango.framework/Scripts/strip-simulator-arch.sh"
 ```
 
-## License
-
-Copyright 2017 Tango Targeting, Inc.
+[[Prepare and Initialize]] ▶
 
 [1]: http://tangotargeting.com
