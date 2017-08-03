@@ -55,8 +55,7 @@ For iOS 10 you should also add:
 // MARK: UNUserNotificationCenterDelegate Methods
 
 @available(iOS 10.0, *)
-func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse, withCompletionHandler
-completionHandler: @escaping () -> Void) {
+func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse, withCompletionHandler completionHandler: @escaping () -> Void) {
     Tango.userNotificationCenter(center, didReceive: response, withCompletionHandler: completionHandler)
 }
 
