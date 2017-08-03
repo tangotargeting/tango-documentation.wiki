@@ -4,4 +4,4 @@ Triggering an automated campaign with Tango Targeting SDK is straightforward. Al
 Tango.triggerWithKey(trigger: "your-campaign-trigger");
 ```
 
-◀ Handle custom actions | [Manage segments](https://github.com/tangotargeting/tango-documentation/wiki/Manage-segments-iOS) ▶
+◀ [Handle custom actions](https://github.com/tangotargeting/tango-documentation/wiki/Handle-custom-actions-iOS) | [Manage segments](https://github.com/tangotargeting/tango-documentation/wiki/Manage-segments-iOS) ▶
