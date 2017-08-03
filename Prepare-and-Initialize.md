@@ -20,7 +20,7 @@ In the `didFinishLaunchingWithOptions`, setup notification delegate and initiali
 UNUserNotificationCenter.current().delegate = self
 
 // Initialize with API key
-Tango.initialize(tango: "apiKey")
+Tango.initialize(tango: "your-tango-sdk-key")
 ```
 
 After that you should implement the following delegate methods.
