@@ -98,4 +98,4 @@ At this point you should be ready to go. To test if the installation succeeded y
 
 If a campaign doesn't trigger it is possible it did not reach the device yet as the synchronization is triggered approximately every ten minutes. To go around this, you could simply restart the application and a synchronization will immediately trigger. Note that real-time campaigns don't need any synchronization to work.
 
-◀ [Installation](https://github.com/tangotargeting/tango-documentation/wiki/Installation---iOS) | [Handle custom actions]() ▶
+◀ [Installation](https://github.com/tangotargeting/tango-documentation/wiki/Installation---iOS) | [Handle custom actions](https://github.com/tangotargeting/tango-documentation/wiki/Handle-custom-actions-iOS) ▶
