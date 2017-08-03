@@ -14,7 +14,7 @@ Add UNUserNotificationCenterDelegate in app delegate:
 class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterDelegate {}
 ```
 
-In the `didFinishLaunchingWithOptions`, setup notification delegate and initialize SDK with API key by using `initialize` method.
+In the `didFinishLaunchingWithOptions`, setup notification delegate and initialize the Tango Targeting SDK with your Tango SDK key by calling `Tango.initialize()`.
 
 ``` objc
 UNUserNotificationCenter.current().delegate = self
