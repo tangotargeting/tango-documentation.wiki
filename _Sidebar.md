@@ -37,7 +37,7 @@
     * [Installation](https://github.com/tangotargeting/tango-documentation/wiki/Installation---iOS)
     * [[Prepare and Initialize]]
     * [[Handle custom actions]]
-    * [[Trigger automated campaigns]]
+    * [Trigger automated campaigns](https://github.com/tangotargeting/tango-documentation/wiki/Trigger-automated-campaigns-iOS)
     * [Manage segments](https://github.com/tangotargeting/tango-documentation/wiki/Manage-segments-iOS)
     * [[Cordova support]]
 ### API reference
