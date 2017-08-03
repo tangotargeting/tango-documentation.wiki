@@ -4,19 +4,19 @@ After adding the framework into the project by following the [Installation](http
 
 Open your project AppDelegate.m file and import the Tango framework.
 
-``` swift
+```swift
 import Tango
 import UserNotifications
 ```
 
 Add UNUserNotificationCenterDelegate in app delegate: 
-``` objc
+```swift
 class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterDelegate {}
 ```
 
 In the `didFinishLaunchingWithOptions`, setup notification delegate and initialize the Tango Targeting SDK with your Tango SDK key by calling `Tango.initialize()`.
 
-``` swift
+```swift
 UNUserNotificationCenter.current().delegate = self
 
 // Initialize with API key
