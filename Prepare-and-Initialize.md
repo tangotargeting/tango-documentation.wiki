@@ -9,7 +9,7 @@ import Tango
 import UserNotifications
 ```
 
-Add UNUserNotificationCenterDelegate in app delegate: 
+Add `UNUserNotificationCenterDelegate` in app delegate: 
 ```swift
 class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterDelegate {}
 ```
@@ -24,7 +24,7 @@ Tango.initialize(tango: "your-tango-sdk-key")
 ```
 
 After that you should implement the following delegate methods.
-``` objc
+```swift
 func application(_ application: UIApplication, didReceiveRemoteNotification userInfo: [AnyHashable : Any], fetchCompletionHandler completionHandler: @escaping (UIBackgroundFetchResult) -> Void) {
     Tango.application(application, didReceiveRemoteNotification: userInfo)
 }
@@ -51,7 +51,7 @@ func application(_ application: UIApplication, didReceive notification: UILocalN
 ```
 
 For iOS 10 you should also add: 
-``` objc
+```swift
 // MARK: UNUserNotificationCenterDelegate Methods
 
 @available(iOS 10.0, *)
@@ -71,12 +71,12 @@ func userNotificationCenter(_ center: UNUserNotificationCenter, willPresent noti
 
 Open the  NotificationService class you have created following the [Installation Guide](https://github.com/tangotargeting/tango-documentation/wiki/Installation---iOS) and add the following import:
 
-``` objc
+```swift
 import TangoRichNotification
 ```
 
 Then, in the `didReceive(_ request: UNNotificationRequest, withContentHandler contentHandler: @escaping (UNNotificationContent)` method replace the following code:
-``` objc
+```swift
 if let bestAttemptContent = bestAttemptContent {
     // Modify the notification content here...
     bestAttemptContent.title = "\(bestAttemptContent.title) [modified]"
@@ -86,7 +86,7 @@ if let bestAttemptContent = bestAttemptContent {
 
 with:
 
-``` objc
+```swift
 if let bestAttemptContent = bestAttemptContent {
     TangoRichNotification.setupRichContent(content: bestAttemptContent,  apiKey: "apiKey", completionHandler: { (content) in contentHandler(content)})
 }
