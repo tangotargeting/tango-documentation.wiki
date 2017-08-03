@@ -35,6 +35,7 @@
     * [[Cordova support]]
 * iOS
     * [Installation](https://github.com/tangotargeting/tango-documentation/wiki/Installation---iOS)
+    * [[Prepare and Initialize]]
     * [[Handle custom actions]]
     * [[Trigger automated campaigns]]
     * [[Manage segments]]
