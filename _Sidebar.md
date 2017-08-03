@@ -38,6 +38,6 @@
     * [[Prepare and Initialize]]
     * [[Handle custom actions]]
     * [[Trigger automated campaigns]]
-    * [[Manage segments]]
+    * [Manage segments](https://github.com/tangotargeting/tango-documentation/wiki/Manage-segments-iOS)
     * [[Cordova support]]
 ### API reference
