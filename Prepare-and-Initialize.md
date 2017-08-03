@@ -78,7 +78,7 @@ Open the  NotificationService class you have created following the [Installation
 import TangoRichNotification
 ```
 
-Then, in `didReceive(_ request: UNNotificationRequest, withContentHandler contentHandler: @escaping (UNNotificationContent)` method replace the following code:
+Then, in the `didReceive(_ request: UNNotificationRequest, withContentHandler contentHandler: @escaping (UNNotificationContent)` method replace the following code:
 ``` objc
 if let bestAttemptContent = bestAttemptContent {
 	// Modify the notification content here...
@@ -91,7 +91,7 @@ with:
 
 ``` objc
 if let bestAttemptContent = bestAttemptContent {
-            TangoRichNotification.setupRichContent(content: bestAttemptContent,  apiKey: "apiKey", completionHandler: { (content) in contentHandler(content)})
+    TangoRichNotification.setupRichContent(content: bestAttemptContent,  apiKey: "apiKey", completionHandler: { (content) in contentHandler(content)})
 }
 ```
 
