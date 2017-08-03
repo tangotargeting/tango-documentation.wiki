@@ -94,6 +94,8 @@ if let bestAttemptContent = bestAttemptContent {
 
 ### Test
 
-To test if the installation succeeded you should enter the Tango Targeting account then create and activate some campaigns. The easiest way is to create a real-time campaign but it pays off to test all campaigns as some of them have specific needs(like location permissions).
+At this point you should be ready to go. To test if the installation succeeded you should enter the Tango Targeting account then create and activate some campaigns. The easiest way is to create a real-time campaign but it pays off to test all campaigns as some of them have specific needs(like location permissions).
 
 If a campaign doesn't trigger it is possible it did not reach the device yet as the synchronization is triggered approximately every ten minutes. To go around this, you could simply restart the application and a synchronization will immediately trigger. Note that real-time campaigns don't need any synchronization to work.
+
+◀ [Installation](https://github.com/tangotargeting/tango-documentation/wiki/Installation---iOS) | [Handle custom actions]() ▶
