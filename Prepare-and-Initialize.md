@@ -72,7 +72,7 @@ Tango.userNotificationCenter(center, willPresent: notification, withCompletionHa
 
 ### TangoRichNotification framework
 
-Open the  NotificationService class you have created following the [[Installation Guide]](https://github.com/tangotargeting/tango-documentation/wiki/Installation---iOS) and add the following import:
+Open the  NotificationService class you have created following the [Installation Guide](https://github.com/tangotargeting/tango-documentation/wiki/Installation---iOS) and add the following import:
 
 ``` objc
 import TangoRichNotification
