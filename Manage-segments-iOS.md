@@ -4,7 +4,7 @@ To add new segments to an iOS device use the following line:
 
 ```swift
 func yourCustomMethod() {
-	Tango.registerSegments(segments: ["firstSegment", "secondSegment"])
+    Tango.registerSegments(segments: ["firstSegment", "secondSegment"])
 }
 ```
 ***Note:*** Segments can be associated with the device externally as well.
