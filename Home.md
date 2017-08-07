@@ -27,12 +27,17 @@
 * [[Overview]]
 * [[Campaign reports]]
 ## Developer Guide
-### Android
-* [[Installation]]
-* [[Handle custom actions]]
-* [[Trigger automated campaigns]]
-### iOS
-* [[Installation]]
-* [[Handle custom actions]]
-* [[Trigger automated campaigns]]
+* Android
+    * [[Installation]]
+    * [[Handle custom actions]]
+    * [[Trigger automated campaigns]]
+    * [[Manage segments]]
+    * [[Cordova support]]
+* iOS
+    * [Installation](https://github.com/tangotargeting/tango-documentation/wiki/Installation---iOS)
+    * [[Prepare and Initialize]]
+    * [Handle custom actions](https://github.com/tangotargeting/tango-documentation/wiki/Handle-custom-actions-iOS)
+    * [Trigger automated campaigns](https://github.com/tangotargeting/tango-documentation/wiki/Trigger-automated-campaigns-iOS)
+    * [Manage segments](https://github.com/tangotargeting/tango-documentation/wiki/Manage-segments-iOS)
+    * [[Cordova support]]
 ### API reference
