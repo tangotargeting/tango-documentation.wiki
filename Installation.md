@@ -46,7 +46,19 @@ You can find your Company API key by visiting the integration page inside the co
 
 ### 3. Add Firebase to your project
 
-Tango uses FCM to send real-time campaigns to devices. You have to add Firebase to your project by following the instructions [here][3].
+Tango uses FCM to send real-time campaigns to devices. 
+
+If you prefer not to use the Firebase Assistant, you can still add Firebase to your app using the Firebase console.
+
+To add Firebase to your app you'll need a Firebase project and a Firebase configuration file for your app.
+
+1. Create a Firebase project in the [Firebase console](https://console.firebase.google.com/), if you don't already have one. If you already have an existing Google project associated with your mobile app, click **Import Google Project**. Otherwise, click **Create New Project**.
+2. Click **Add Firebase to your Android app** and follow the setup steps. If you're importing an existing Google project, this may happen automatically and you can just [download the config file](https://support.google.com/firebase/answer/7015592).
+3. When prompted, enter your app's package name. It's important to enter the package name your app is using; this can only be set when you add an app to your Firebase project.
+4. At the end, you'll download a `google-services.json` file. You can download this file again at any time.
+5. If you haven't done so already, copy this into your project's module folder, typically `app/`.
+
+For full instructions on how to add Firebase to an Android project click [here][3].
 
 After you have successfully integrated Firebase, copy the FCM **Server key** and **Sender Id** from here: 
 
