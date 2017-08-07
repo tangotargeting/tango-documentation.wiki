@@ -57,6 +57,35 @@ To add Firebase to your app you'll need a Firebase project and a Firebase config
 3. When prompted, enter your app's package name. It's important to enter the package name your app is using; this can only be set when you add an app to your Firebase project.
 4. At the end, you'll download a `google-services.json` file. You can download this file again at any time.
 5. If you haven't done so already, copy this into your project's module folder, typically `app/`.
+6. First, add rules to your root-level `build.gradle` file, to include the google-services plugin: 
+```groovy
+buildscript {
+    // ...
+    dependencies {
+        // ...
+        classpath 'com.google.gms:google-services:3.1.0'
+    }
+}
+```
+7. Then, in your module Gradle file (usually the app/build.gradle), add the apply plugin line at the bottom of the file to enable the Gradle plugin:
+```groovy
+apply plugin: 'com.android.application'
+
+android {
+  // ...
+}
+
+dependencies {
+  // ...
+  compile 'com.google.firebase:firebase-core:11.0.4'
+  
+  // Getting a "Could not find" error? Make sure you have
+  // the latest Google Repository in the Android SDK manager
+}
+
+// ADD THIS AT THE BOTTOM
+apply plugin: 'com.google.gms.google-services'
+```
 
 For full instructions on how to add Firebase to an Android project click [here][3].
 
